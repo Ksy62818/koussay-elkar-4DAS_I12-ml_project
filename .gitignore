@@ -1,0 +1,13 @@
+venv/
+.venv/
+*.csv
+*.joblib
+mlruns/
+.env
+*.pem
+__pycache__/
+.pytest_cache/
+*.pyc
+.prefect/
+nohup.out
+*.log
